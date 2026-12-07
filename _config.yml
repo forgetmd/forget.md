@@ -1,0 +1,15 @@
+title: FORGET.md
+description: An open file that sets how AI agents must forget.
+url: https://forgetmd.org
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - python
+  - js
+  - "*.zip"
