@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+build/
+python/dist/
+node_modules/
+*.tgz
+js/README.md
+js/LICENSE
+python/README.md
+python/LICENSE
