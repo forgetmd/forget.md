@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="band">
+    <div class="wrap">
+      <a class="mark" href="{{ '/' | relative_url }}">FORGET.md</a>
+      <nav>
+        <a href="{{ '/SPEC.html' | relative_url }}">Specification</a>
+        <a href="{{ '/MAPPING.html' | relative_url }}">Mapping</a>
+        <a href="{{ '/GOVERNANCE.html' | relative_url }}">Governance</a>
+        <a href="https://github.com/forgetmd/forget.md">GitHub</a>
+      </nav>
+    </div>
+    {% if page.url == '/' %}
+    <div class="wrap hero">
+      <p class="eyebrow">An open standard · v0.1 draft</p>
+      <h1 class="hero-title">What your AI agents<br>must forget.</h1>
+      <p class="lede">One plain file, written by you, that every memory system must follow: what it never keeps, how memory fades, when it settles, and how it is erased.</p>
+    </div>
+    {% endif %}
+  </header>
+
+  <main class="wrap content{% if page.url == '/' %} home{% endif %}">
+    {{ content }}
+  </main>
+
+  <footer class="wrap foot">
+    <p>FORGET.md is an open specification. Text under CC BY 4.0, code under Apache-2.0.</p>
+    <p><a href="https://github.com/forgetmd/forget.md">github.com/forgetmd/forget.md</a></p>
+  </footer>
+</body>
+</html>
