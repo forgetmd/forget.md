@@ -54,12 +54,18 @@ scope: personal
 | [GOVERNANCE.md](GOVERNANCE.md) | How the spec changes, and its neutrality |
 | [IMPLEMENTATIONS.md](IMPLEMENTATIONS.md) | Who supports FORGET.md |
 
-## Validate a file
+## Install and validate
 
 ```bash
-cd python
-python3 -m forget_md validate ../examples/personal/FORGET.md
-python3 -m forget_md merge ../examples/organization/FORGET.md ../examples/personal/FORGET.md
+pip install forget-md        # Python 3.9+, no dependencies
+npm install -g forget-md     # Node 18+, no dependencies (or run it with npx forget-md)
+```
+
+Both install the same command:
+
+```bash
+forget-md validate FORGET.md
+forget-md merge company/FORGET.md project/FORGET.md
 ```
 
 `merge` combines files from least to most specific. The most restrictive rule always wins, so a project file can tighten a company policy but never loosen it.
