@@ -1,0 +1,14 @@
+{
+  "name": "forget-md",
+  "version": "0.1.0",
+  "description": "Reference validator and merger for FORGET.md, the open policy file for how AI agents forget",
+  "main": "index.js",
+  "bin": { "forget-md": "cli.js" },
+  "files": ["index.js", "cli.js", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test.js" },
+  "keywords": ["ai", "agents", "memory", "forgetting", "privacy", "standard", "forget.md"],
+  "author": "Lucas E. Wall",
+  "license": "Apache-2.0",
+  "homepage": "https://forgetmd.org",
+  "engines": { "node": ">=18" }
+}
